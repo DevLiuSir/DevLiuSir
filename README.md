@@ -1,14 +1,24 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&text=Hello!&animation=twinkling&section=header&textBg=false&strokeWidth=0&fontAlign=50&fontSize=45"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=150&color=gradient&text=Hello!&animation=twinkling&section=header&textBg=false&strokeWidth=0&fontAlign=50&fontSize=45"/>
 </p>
 
 <p align="center">
-<img width="80.5%" src="./header.svg"/>
+<img width="100%" src="./header.svg"/>
+<img width="100%" src="./hero.svg"/>
 
 <!-- 两列布局，2个卡片，无边框 -->
-<img align="left" width=50% alt="github stats" src="https://github-stats-extended.vercel.app/api?username=devliusir&show_icons=true&include_all_commits=true&count_private=true&icon_color=FFAC46&title_color=FFAC46&text_color=718096&hide_title=true&hide_border=true&theme=transparent" />
+<div align="center">
+<picture>
+<img align="left" height="170" alt="github stats" src="https://github-stats-extended.vercel.app/api?username=devliusir&show_icons=true&include_all_commits=true&count_private=true&icon_color=FFAC46&title_color=FFAC46&text_color=718096&hide_title=true&hide_border=true&theme=transparent" />
+</picture>
 
-<img align="right" width=45.0% src="https://count.getloli.com/get/@DevLiuSir?theme=gelbooru" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DevLiuSir&layout=compact&hide_border=true&theme=transparent&title_color=f0a500&text_color=e6e6e6&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevLiuSir&layout=compact&hide_border=true&theme=transparent&title_color=e62429&text_color=333333&langs_count=10" alt="Top languages" />
+</picture>
+
+
+</div>
 
 <!-- 清浮动，防止下面内容跑到这一行里面，必加 -->
 <br clear="both">
